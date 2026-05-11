@@ -1,0 +1,13 @@
+<!-- Save this as icon.svg, then convert to icon-192.png and icon-512.png -->
+<!-- Or use any PNG image generator / Figma / Canva -->
+<!-- Recommended: go to https://favicon.io and create a 512x512 PNG with the text "TL" -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="80" fill="#0a0a0a"/>
+  <rect x="40" y="40" width="432" height="432" rx="60" fill="#141414"/>
+  <!-- Dumbbell icon -->
+  <rect x="220" y="130" width="72" height="252" rx="16" fill="#e8ff47"/>
+  <rect x="130" y="190" width="90" height="48" rx="14" fill="#e8ff47"/>
+  <rect x="100" y="210" width="40" height="92" rx="12" fill="#c8df30"/>
+  <rect x="292" y="190" width="90" height="48" rx="14" fill="#e8ff47"/>
+  <rect x="372" y="210" width="40" height="92" rx="12" fill="#c8df30"/>
+</svg>
